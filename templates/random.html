@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>今天吃什麼</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f5f5f5;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .food-card{
+            background-color: white;
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        img{
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        a{
+            text-decoration: none;
+        }
+
+        button{
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>今天吃這個！</h1>
+
+    <div class="food-card">
+
+        <img src="{{ food.image }}">
+
+        <h2>{{ food.name }}</h2>
+
+        <p>類型：{{ food.category }}</p>
+
+        <p>評分：{{ food.rating }} ⭐</p>
+
+    </div>
+
+    <br>
+
+    <a href="/random">
+        <button>再推薦一次</button>
+    </a>
+
+    <a href="/">
+        <button>回首頁</button>
+    </a>
+
+</body>
+</html>
